@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" fill="none" stroke="#f2f2f2" stroke-width="2" stroke-linejoin="round">
+    <!-- логотип figma контуром -->
+    <path d="M60 16 H47 a13 13 0 0 0 0 26 H60 Z"/>
+    <path d="M60 16 H73 a13 13 0 0 1 0 26 H60 Z"/>
+    <path d="M60 42 H47 a13 13 0 0 0 0 26 H60 Z"/>
+    <circle cx="73" cy="55" r="13"/>
+    <path d="M60 68 H47 a13 13 0 1 0 13 13 V68 Z"/>
+</svg>

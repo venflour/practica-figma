@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#f2f2f2" stroke-width="2" stroke-linecap="round">
+    <!-- окно браузера -->
+    <rect x="24" y="14" width="72" height="48"/>
+    <line x1="24" y1="22" x2="96" y2="22"/>
+    <!-- картинка с крестом -->
+    <rect x="30" y="28" width="60" height="26"/>
+    <line x1="30" y1="28" x2="90" y2="54"/>
+    <line x1="90" y1="28" x2="30" y2="54"/>
+    <!-- строки текста -->
+    <line x1="24" y1="72" x2="96" y2="72"/>
+    <line x1="24" y1="80" x2="88" y2="80"/>
+    <line x1="24" y1="88" x2="72" y2="88"/>
+</svg>

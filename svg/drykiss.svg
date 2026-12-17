@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" fill="none" stroke="#f2f2f2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- D -->
+    <path d="M22 20 L19 96"/>
+    <path d="M22 22 C56 16 62 58 42 88 C34 96 26 97 19 95"/>
+    <!-- r -->
+    <path d="M76 55 L73 96"/>
+    <path d="M73 70 C79 56 90 52 97 58"/>
+    <!-- y -->
+    <path d="M106 55 L114 82"/>
+    <path d="M130 52 L114 82 L102 112"/>
+    <!-- K -->
+    <path d="M162 20 L159 96"/>
+    <path d="M188 24 L161 60 L190 96"/>
+    <!-- i -->
+    <path d="M207 56 L204 96"/>
+    <line x1="207" y1="38" x2="207" y2="41"/>
+    <!-- s -->
+    <path d="M243 58 C227 51 223 68 236 73 C250 78 247 93 229 92"/>
+    <!-- s -->
+    <path d="M280 58 C264 51 260 68 273 73 C287 78 284 93 266 92"/>
+</svg>
