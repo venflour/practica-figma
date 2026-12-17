@@ -1,4 +1,4 @@
-﻿// помечаем что js работает (для анимации появления)
+﻿
 document.documentElement.classList.add('js');
 
 var burgerBtn = document.getElementById('burgerBtn');
@@ -7,7 +7,7 @@ var designLink = document.querySelector('[data-nav="design"]');
 var sections = document.querySelectorAll('.section');
 var fades = document.querySelectorAll('.fade');
 
-// бургер
+
 burgerBtn.addEventListener('click', function() {
     var opened = navMenu.classList.toggle('open');
     burgerBtn.classList.toggle('active');
@@ -30,7 +30,7 @@ document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') closeMenu();
 });
 
-// подсветка design когда скроллим по его экранам
+
 var designFamily = ['design', 'process', 'tools', 'why', 'style'];
 
 function updateNav() {
@@ -51,7 +51,7 @@ function updateNav() {
 window.addEventListener('scroll', updateNav);
 updateNav();
 
-// плавное появление блоков
+
 if ('IntersectionObserver' in window) {
     var observer = new IntersectionObserver(function(entries) {
         for (var n = 0; n < entries.length; n++) {

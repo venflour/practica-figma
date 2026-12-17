@@ -27,7 +27,7 @@ a:focus-visible, button:focus-visible {
     outline-offset: 3px;
 }
 
-/* ===== ШАПКА ===== */
+
 .header {
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -88,7 +88,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
 .burger.active span:nth-child(2) { opacity: 0; }
 .burger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* ===== СЕКЦИИ ===== */
+
 .section {
     min-height: 100vh;
     padding: 24vh 72px 96px;
@@ -121,13 +121,13 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
     line-height: 1.85;
 }
 
-/* главная */
+
 .greeting { font-size: 46px; font-weight: bold; margin-bottom: 18px; }
 .home-line { font-size: 20px; font-weight: bold; color: #c9c9c9; margin-bottom: 6px; }
 .home-line strong { color: #f2f2f2; }
 .mono { font-family: 'Courier New', monospace; color: #f2f2f2; }
 
-/* иконки крупнее, как в макете */
+
 .icons-row { display: flex; flex-wrap: wrap; gap: 96px; margin-top: 12vh; }
 
 .icon-card {
@@ -149,7 +149,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
 }
 .icon-card:hover .icon-label { color: #f2f2f2; }
 
-/* why и style */
+
 .split { display: flex; flex-direction: column; align-items: flex-start; width: 100%; }
 .split-picture { margin-top: 10vh; align-self: center; }
 
@@ -161,7 +161,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
     50% { transform: translateY(-6px); }
 }
 
-/* появление при скролле */
+
 .js .fade {
     opacity: 0;
     transform: translateY(18px);
@@ -171,7 +171,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
 #home .fade:nth-child(2) { transition-delay: 0.1s; }
 #home .fade:nth-child(3) { transition-delay: 0.2s; }
 
-/* ===== ПОДВАЛ ===== */
+
 .footer {
     padding: 32px 72px;
     border-top: 1px solid #1a1a1a;
@@ -200,7 +200,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
 }
 .footer-links a:hover { color: #f2f2f2; }
 
-/* ===== ПЛАНШЕТЫ ===== */
+
 @media (max-width: 1024px) {
     .header { padding: 0 28px; }
     .nav { gap: 18px; }
@@ -215,7 +215,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
     .footer { padding: 28px 44px; }
 }
 
-/* ===== ТЕЛЕФОНЫ ===== */
+
 @media (max-width: 768px) {
     .header { padding: 0 16px; }
     .header-right { gap: 16px; }
@@ -255,7 +255,7 @@ a.nav-link:hover, a.nav-link.active { color: #f2f2f2; }
     .footer-links { justify-content: center; gap: 14px; }
 }
 
-/* ===== МАЛЕНЬКИЕ ТЕЛЕФОНЫ ===== */
+
 @media (max-width: 480px) {
     .section { padding: 104px 16px 56px; }
     .section-home { padding-top: 56px; }
